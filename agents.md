@@ -23,7 +23,7 @@ The project must always compile.
 - Use clear variable and method names, and keep methods short.
 - Words are stored in the arrays `categoryNames` and `words` at the top of the class.
   To add a category, add its name to `categoryNames` and its words to `words` at the same position.
-- Use only one `Scanner` for reading input.
+- Use only the one `scanner` field for reading input, and `readNumber(...)` when a number is needed.
 - Add one feature at a time.
 
 ## Documentation

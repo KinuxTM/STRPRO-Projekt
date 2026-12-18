@@ -6,8 +6,8 @@ In charades, one player (the "actor") gets a secret word and acts it out without
 Their team tries to guess the word before the time runs out. Each correct guess is worth one
 point, and at the end the team with the most points wins.
 
-The project is still in development: right now the program can list the word categories.
-The planned features are listed in [features.md](features.md).
+2 to 4 teams can play. You choose a category, the time per turn and the number of rounds.
+All features are listed in [features.md](features.md).
 
 ## Author
 
