@@ -1,10 +1,13 @@
 # Charades
 
-A simple charades party game that runs in the terminal, written in Java.
+A simple charades party game for the terminal, written in Java.
 
-One player (the "actor") sees a word on the screen and acts it out without speaking.
-Their team tries to guess it before the timer runs out. Each correct guess is worth one
-point, and after all rounds the team with the most points wins.
+In charades, one player (the "actor") gets a secret word and acts it out without speaking.
+Their team tries to guess the word before the time runs out. Each correct guess is worth one
+point, and at the end the team with the most points wins.
+
+The project is still in development: right now the program can list the word categories.
+The planned features are listed in [features.md](features.md).
 
 ## Author
 
@@ -21,25 +24,14 @@ javac Charades.java
 java Charades
 ```
 
-## How to play
-
-1. Choose **Play a game** in the main menu.
-2. Enter the number of teams (1 to 4) and, optionally, their names.
-3. Pick a category (or "Mixed"), the seconds per turn and the number of rounds.
-4. On each turn, hand the computer to the actor and press Enter to start the timer.
-5. While the word is shown:
-   - press **Enter** when the team guessed it (+1 point),
-   - type **s** and Enter to skip the word,
-   - type **q** and Enter to end the turn early.
-6. After the last round the final scoreboard and the winner are shown.
-
-See [features.md](features.md) for the full feature list.
+See [manual.md](manual.md) for how to use the program.
 
 ## Project files
 
 | File | Purpose |
 | --- | --- |
-| `Charades.java` | The whole game (menu, word lists, timer, scoring) |
+| `Charades.java` | The program code |
 | `README.md` | This description |
-| `features.md` | Numbered list of features |
+| `manual.md` | How to interact with the application |
+| `features.md` | Numbered list of features (✅ = implemented) |
 | `agents.md` | Instructions for AI coding agents working on this project |
